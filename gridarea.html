@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+           display: grid;
+           grid-area: header;
+              grid-template-areas:
+                 "header header header"
+                 "menu content content"
+                 "footer footer footer";
+
+                 grid-template-columns: 200px 1fr;
+                 grid-template-rows: 80px 1fr 60fr;
+                    gap: 10px;
+        }
+
+      .header , .menu , .content , .footer {
+       background-color: red;
+         
+     }
+
+     @keyframes (max-width:768px;){
+        .container{
+           grid-template-areas:
+                 "header"
+                 "menu"
+                 "content"
+                 "footer";
+
+                 grid-template-columns: 2fr;
+               
+        }
+     }
+                          
+    </style>
+</head>
+<body>
+    <div class="container">
+       <div class="header">Header</div>
+       <div class="menu">Menu</div>
+       <div class="content">Content</div>
+     <div class="footer">Footer</div>
+    </div>
+</body>
+</html>
